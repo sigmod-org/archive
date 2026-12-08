@@ -1,0 +1,10 @@
+---
+title: "Distinguished Profiles in Databases (post 2024)"
+permalink: "/publications/new-profiles/"
+layout: page.njk
+updated: "2026-12-08"
+---
+{%- set list = newProfiles -%}
+{%- set withPdf = list | selectattr("pdf") | length -%}
+<p class="iv-intro">Conversations with leading database researchers by H. V. Jagadish, recorded {{ (list | sort(false, false, "year") | first).year }}–{{ (list | sort(true, false, "year") | first).year }}. Each interview has a video and an audio version, and {{ withPdf }} of the {{ list | length }} also have the transcript published in <em>SIGMOD Record</em>. For the earlier interviews by Marianne Winslett, see <a href="/publications/interview/">Distinguished Profiles in Databases (2001–2014)</a>.</p>
+{% include "interview-list.njk" %}

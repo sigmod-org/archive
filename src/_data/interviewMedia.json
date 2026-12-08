@@ -1,4 +1,5 @@
 {
   "video": "https://archive.sigmod.org/media/distinguished_profiles/mp4s/",
-  "audio": "https://archive.sigmod.org/media/distinguished_profiles/mp3s/"
+  "audio": "https://archive.sigmod.org/media/distinguished_profiles/mp3s/",
+  "new": "https://archive.sigmod.org/media/new_distinguished_profiles/"
 }

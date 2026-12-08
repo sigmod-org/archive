@@ -1,4 +1,7 @@
 {
-  "crumb": { "label": "Distinguished Profiles in Databases", "url": "/publications/interview/" },
+  "crumb": {
+    "label": "Distinguished Profiles in Databases (2001–2014)",
+    "url": "/publications/interview/"
+  },
   "layout": "interview.njk"
 }

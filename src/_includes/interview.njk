@@ -3,9 +3,15 @@ layout: page.njk
 ---
 {#- One interview page, built from src/_data/interviews.json (matched by URL).
     Media locations come from src/_data/interviewMedia.json; the MP4/MP3 files are not stored in this repo. -#}
-{%- for iv in interviews %}{% if iv.url == page.url -%}
+{%- for iv in interviews.concat(newProfiles) %}{% if iv.url == page.url -%}
+{%- if iv.media == "new" -%}
+{#- interviews recorded since 2024: one folder holding both files, see interviewMedia.json -#}
+{%- set mp4 = interviewMedia.new ~ iv.video -%}
+{%- set mp3 = interviewMedia.new ~ iv.mp3 -%}
+{%- else -%}
 {%- set mp4 = interviewMedia.video ~ (iv.video | replace(".flv", ".mp4")) -%}
 {%- set mp3 = interviewMedia.audio ~ (iv.mp3.split("/") | last) -%}
+{%- endif -%}
 {%- set dur = iv.duration.split(":") -%}
 <style>
   .iv-player { margin: 0 0 20px; }
@@ -18,13 +24,13 @@ layout: page.njk
 </style>
 
 <figure class="iv-player">
-  <video controls preload="metadata" poster="{{ iv.photo }}" width="720" height="406">
+  <video controls preload="metadata" poster="{{ iv.poster or iv.photo }}" width="720" height="406">
     <source src="{{ mp4 }}" type="video/mp4">
     <a href="{{ mp4 }}">Download the video (MP4)</a>
   </video>
 </figure>
 
-<p class="iv-facts">Recorded {{ iv.year }} · {{ dur[0] | int }} min {{ dur[1] | int }} s</p>
+<p class="iv-facts">Recorded {{ iv.year }}{% if iv.interviewer %} · Interviewed by {{ iv.interviewer }}{% endif %} · {{ dur[0] | int }} min {{ dur[1] | int }} s</p>
 
 <div class="iv-more">
   <div id="audio"><strong>Audio</strong><audio controls preload="none" src="{{ mp3 }}"></audio><a href="{{ mp3 }}" download>Download MP3</a></div>

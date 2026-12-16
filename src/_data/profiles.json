@@ -282,7 +282,8 @@
     "photo": "/publications/interviews/photos/sellis.jpg",
     "video": "timos-sellis.mp4",
     "audio": "timos-sellis.mp3",
-    "pdf": "/publications/interviews/pdf/05_Profiles_Sellis.pdf"
+    "pdf": "/publications/interviews/pdf/05_Profiles_Sellis.pdf",
+    "poster": "/publications/interviews/posters/timos-sellis.jpg"
   },
   {
     "slug": "kenneth-ross",
@@ -294,7 +295,8 @@
     "photo": "/publications/interviews/photos/ross.jpg",
     "video": "kenneth-ross.mp4",
     "audio": "kenneth-ross.mp3",
-    "pdf": "/publications/interviews/pdf/06_Profiles_Ross.pdf"
+    "pdf": "/publications/interviews/pdf/06_Profiles_Ross.pdf",
+    "poster": "/publications/interviews/posters/kenneth-ross.jpg"
   },
   {
     "slug": "dan-suciu",
@@ -306,7 +308,8 @@
     "photo": "/publications/interviews/photos/suciu.jpg",
     "video": "dan-suciu.mp4",
     "audio": "dan-suciu.mp3",
-    "pdf": "/publications/interviews/pdf/06_profiles_Suciu.pdf"
+    "pdf": "/publications/interviews/pdf/06_profiles_Suciu.pdf",
+    "poster": "/publications/interviews/posters/dan-suciu.jpg"
   },
   {
     "slug": "ron-fagin",
@@ -318,7 +321,8 @@
     "photo": "/publications/interviews/photos/fagin.jpg",
     "video": "ron-fagin.mp4",
     "audio": "ron-fagin.mp3",
-    "pdf": "/publications/interviews/pdf/06_profiles_Fagin.pdf"
+    "pdf": "/publications/interviews/pdf/06_profiles_Fagin.pdf",
+    "poster": "/publications/interviews/posters/ron-fagin.jpg"
   },
   {
     "slug": "rick-hull",
@@ -330,7 +334,8 @@
     "photo": "/publications/interviews/photos/hull.jpg",
     "video": "rick-hull.mp4",
     "audio": "rick-hull.mp3",
-    "pdf": "/publications/interviews/pdf/07_profiles_Hull.pdf"
+    "pdf": "/publications/interviews/pdf/07_profiles_Hull.pdf",
+    "poster": "/publications/interviews/posters/rick-hull.jpg"
   },
   {
     "slug": "aditya-parameswaran",
@@ -342,7 +347,8 @@
     "photo": "/publications/interviews/photos/parameswaran.jpg",
     "video": "aditya-parameswaran.mp4",
     "audio": "aditya-parameswaran.mp3",
-    "pdf": "/publications/interviews/pdf/08_profiles_Parameswaran.pdf"
+    "pdf": "/publications/interviews/pdf/08_profiles_Parameswaran.pdf",
+    "poster": "/publications/interviews/posters/aditya-parameswaran.jpg"
   },
   {
     "slug": "andy-pavlo",
@@ -354,7 +360,8 @@
     "photo": "/publications/interviews/photos/pavlo.jpg",
     "video": "andy-pavlo.mp4",
     "audio": "andy-pavlo.mp3",
-    "pdf": "/publications/interviews/pdf/09_profiles_Pavlo.pdf"
+    "pdf": "/publications/interviews/pdf/09_profiles_Pavlo.pdf",
+    "poster": "/publications/interviews/posters/andy-pavlo.jpg"
   },
   {
     "slug": "sudipto-das",
@@ -366,7 +373,8 @@
     "photo": "/publications/interviews/photos/das.jpg",
     "video": "sudipto-das.mp4",
     "audio": "sudipto-das.mp3",
-    "pdf": "/publications/interviews/pdf/07_profiles_Das.pdf"
+    "pdf": "/publications/interviews/pdf/07_profiles_Das.pdf",
+    "poster": "/publications/interviews/posters/sudipto-das.jpg"
   },
   {
     "slug": "stratos-idreos",
@@ -378,7 +386,8 @@
     "photo": "/publications/interviews/photos/idreos.jpg",
     "video": "stratos-idreos.mp4",
     "audio": "stratos-idreos.mp3",
-    "pdf": "/publications/interviews/pdf/08_profiels_Idreos.pdf"
+    "pdf": "/publications/interviews/pdf/08_profiels_Idreos.pdf",
+    "poster": "/publications/interviews/posters/stratos-idreos.jpg"
   },
   {
     "slug": "carlo-zaniolo",
@@ -390,7 +399,8 @@
     "photo": "/publications/interviews/photos/zaniolo.jpg",
     "video": "carlo-zaniolo.mp4",
     "audio": "carlo-zaniolo.mp3",
-    "pdf": "/publications/interviews/pdf/05_profiles_Zaniolo.pdf"
+    "pdf": "/publications/interviews/pdf/05_profiles_Zaniolo.pdf",
+    "poster": "/publications/interviews/posters/carlo-zaniolo.jpg"
   },
   {
     "slug": "rick-snodgrass",
@@ -402,7 +412,8 @@
     "photo": "/publications/interviews/photos/snodgrass.jpg",
     "video": "rick-snodgrass.mp4",
     "audio": "rick-snodgrass.mp3",
-    "pdf": "/publications/interviews/pdf/07_profiles_Snodgrass.pdf"
+    "pdf": "/publications/interviews/pdf/07_profiles_Snodgrass.pdf",
+    "poster": "/publications/interviews/posters/rick-snodgrass.jpg"
   },
   {
     "slug": "h-v-jagadish",
@@ -414,7 +425,8 @@
     "photo": "/publications/interviews/photos/jagadish.jpg",
     "video": "h-v-jagadish.mp4",
     "audio": "h-v-jagadish.mp3",
-    "pdf": "/publications/interviews/pdf/08_profiles_Jagadish.pdf"
+    "pdf": "/publications/interviews/pdf/08_profiles_Jagadish.pdf",
+    "poster": "/publications/interviews/posters/h-v-jagadish.jpg"
   },
   {
     "slug": "anand-rajaraman",
@@ -426,7 +438,8 @@
     "photo": "/publications/interviews/photos/rajaraman.jpg",
     "video": "anand-rajaraman.mp4",
     "audio": "anand-rajaraman.mp3",
-    "pdf": "/publications/interviews/pdf/07.profiles.rajaraman.pdf"
+    "pdf": "/publications/interviews/pdf/07.profiles.rajaraman.pdf",
+    "poster": "/publications/interviews/posters/anand-rajaraman.jpg"
   },
   {
     "slug": "ryan-johnson",
@@ -438,7 +451,8 @@
     "photo": "/publications/interviews/photos/johnson.jpg",
     "video": "ryan-johnson.mp4",
     "audio": "ryan-johnson.mp3",
-    "pdf": "/publications/interviews/pdf/05.profiles.johnson.pdf"
+    "pdf": "/publications/interviews/pdf/05.profiles.johnson.pdf",
+    "poster": "/publications/interviews/posters/ryan-johnson.jpg"
   },
   {
     "slug": "beng-chin-ooi",
@@ -450,7 +464,8 @@
     "photo": "/publications/interviews/photos/ooi.jpg",
     "video": "beng-chin-ooi.mp4",
     "audio": "beng-chin-ooi.mp3",
-    "pdf": "/publications/interviews/pdf/06_profiles_Ooi.pdf"
+    "pdf": "/publications/interviews/pdf/06_profiles_Ooi.pdf",
+    "poster": "/publications/interviews/posters/beng-chin-ooi.jpg"
   },
   {
     "slug": "rick-cattell",
@@ -462,7 +477,8 @@
     "photo": "/publications/interviews/photos/cattell.jpg",
     "video": "rick-cattell.mp4",
     "audio": "rick-cattell.mp3",
-    "pdf": "/publications/interviews/pdf/08_profiles_Cattell.pdf"
+    "pdf": "/publications/interviews/pdf/08_profiles_Cattell.pdf",
+    "poster": "/publications/interviews/posters/rick-cattell.jpg"
   },
   {
     "slug": "kian-lee-tan",
@@ -474,7 +490,8 @@
     "photo": "/publications/interviews/photos/tan.jpg",
     "video": "kian-lee-tan.mp4",
     "audio": "kian-lee-tan.mp3",
-    "pdf": "/publications/interviews/pdf/06_profiles_Tan.pdf"
+    "pdf": "/publications/interviews/pdf/06_profiles_Tan.pdf",
+    "poster": "/publications/interviews/posters/kian-lee-tan.jpg"
   },
   {
     "slug": "andreas-reuter",
@@ -486,7 +503,8 @@
     "photo": "/publications/interviews/photos/reuter.jpg",
     "video": "andreas-reuter.mp4",
     "audio": "andreas-reuter.mp3",
-    "pdf": "/publications/interviews/pdf/10.profile.reuter.pdf"
+    "pdf": "/publications/interviews/pdf/10.profile.reuter.pdf",
+    "poster": "/publications/interviews/posters/andreas-reuter.jpg"
   },
   {
     "slug": "daniel-abadi",
@@ -498,7 +516,8 @@
     "photo": "/publications/interviews/photos/abadi.jpg",
     "video": "daniel-abadi.mp4",
     "audio": "daniel-abadi.mp3",
-    "pdf": "/publications/interviews/pdf/06.profiles.abadi.pdf"
+    "pdf": "/publications/interviews/pdf/06.profiles.abadi.pdf",
+    "poster": "/publications/interviews/posters/daniel-abadi.jpg"
   },
   {
     "slug": "erich-neuhold",
@@ -510,7 +529,8 @@
     "photo": "/publications/interviews/photos/neuhold.jpg",
     "video": "erich-neuhold.mp4",
     "audio": "erich-neuhold.mp3",
-    "pdf": "/publications/interviews/pdf/06.profiles.neuhold.pdf"
+    "pdf": "/publications/interviews/pdf/06.profiles.neuhold.pdf",
+    "poster": "/publications/interviews/posters/erich-neuhold.jpg"
   },
   {
     "slug": "laura-haas",
@@ -522,7 +542,8 @@
     "photo": "/publications/interviews/photos/haas.jpg",
     "video": "laura-haas.mp4",
     "audio": "laura-haas.mp3",
-    "pdf": "/publications/interviews/pdf/05.profiles.haas.pdf"
+    "pdf": "/publications/interviews/pdf/05.profiles.haas.pdf",
+    "poster": "/publications/interviews/posters/laura-haas.jpg"
   },
   {
     "slug": "alberto-laender",
@@ -534,7 +555,8 @@
     "photo": "/publications/interviews/photos/copy_of_laender.jpg",
     "video": "alberto-laender.mp4",
     "audio": "alberto-laender.mp3",
-    "pdf": "/publications/interviews/pdf/06.profiles.laender.pdf"
+    "pdf": "/publications/interviews/pdf/06.profiles.laender.pdf",
+    "poster": "/publications/interviews/posters/alberto-laender.jpg"
   },
   {
     "slug": "chris-re",
@@ -546,7 +568,8 @@
     "photo": "/publications/interviews/photos/re.jpg",
     "video": "chris-re.mp4",
     "audio": "chris-re.mp3",
-    "pdf": "/publications/interviews/pdf/05.profiles.re.pdf"
+    "pdf": "/publications/interviews/pdf/05.profiles.re.pdf",
+    "poster": "/publications/interviews/posters/chris-re.jpg"
   },
   {
     "slug": "tova-milo",
@@ -558,7 +581,8 @@
     "photo": "/publications/interviews/photos/milo.jpg",
     "video": "tova-milo.mp4",
     "audio": "tova-milo.mp3",
-    "pdf": "/publications/interviews/pdf/04.profiles.milo.pdf"
+    "pdf": "/publications/interviews/pdf/04.profiles.milo.pdf",
+    "poster": "/publications/interviews/posters/tova-milo.jpg"
   },
   {
     "slug": "gerhard-weikum-2",
@@ -570,7 +594,8 @@
     "photo": "/publications/interviews/photos/weikum.jpg",
     "video": "gerhard-weikum-2.mp4",
     "audio": "gerhard-weikum-2.mp3",
-    "pdf": null
+    "pdf": null,
+    "poster": "/publications/interviews/posters/gerhard-weikum-2.jpg"
   },
   {
     "slug": "hank-korth",
@@ -582,7 +607,8 @@
     "photo": "/publications/interviews/photos/copy_of_korth.jpg",
     "video": "hank-korth.mp4",
     "audio": "hank-korth.mp3",
-    "pdf": "/publications/interviews/pdf/05.profiles.korth.pdf"
+    "pdf": "/publications/interviews/pdf/05.profiles.korth.pdf",
+    "poster": "/publications/interviews/posters/hank-korth.jpg"
   },
   {
     "slug": "tamer-ozsu",
@@ -594,7 +620,8 @@
     "photo": "/publications/interviews/photos/ozsu.jpg",
     "video": "tamer-ozsu.mp4",
     "audio": "tamer-ozsu.mp3",
-    "pdf": "/publications/interviews/pdf/05.profiles.ozsu.pdf"
+    "pdf": "/publications/interviews/pdf/05.profiles.ozsu.pdf",
+    "poster": "/publications/interviews/posters/tamer-ozsu.jpg"
   },
   {
     "slug": "catriel-beeri",
@@ -606,7 +633,8 @@
     "photo": "/publications/interviews/photos/beeri.jpg",
     "video": "catriel-beeri.mp4",
     "audio": "catriel-beeri.mp3",
-    "pdf": "/publications/interviews/pdf/07.profiles.beeri.pdf"
+    "pdf": "/publications/interviews/pdf/07.profiles.beeri.pdf",
+    "poster": "/publications/interviews/posters/catriel-beeri.jpg"
   },
   {
     "slug": "david-lomet",
@@ -618,7 +646,8 @@
     "photo": "/publications/interviews/photos/lomet.jpg",
     "video": "david-lomet.mp4",
     "audio": "david-lomet.mp3",
-    "pdf": "/publications/interviews/pdf/06.profiles.lomet.pdf"
+    "pdf": "/publications/interviews/pdf/06.profiles.lomet.pdf",
+    "poster": "/publications/interviews/posters/david-lomet.jpg"
   },
   {
     "slug": "jiawei-han",
@@ -630,7 +659,8 @@
     "photo": "/publications/interviews/photos/han.jpg",
     "video": "jiawei-han.mp4",
     "audio": "jiawei-han.mp3",
-    "pdf": "/publications/interviews/pdf/06.profiles.han.pdf"
+    "pdf": "/publications/interviews/pdf/06.profiles.han.pdf",
+    "poster": "/publications/interviews/posters/jiawei-han.jpg"
   },
   {
     "slug": "divesh-srivastava",
@@ -642,7 +672,8 @@
     "photo": "/publications/interviews/photos/srivastava.jpg",
     "video": "divesh-srivastava.mp4",
     "audio": "divesh-srivastava.mp3",
-    "pdf": "/publications/interviews/pdf/06.profiles.srivastava.pdf"
+    "pdf": "/publications/interviews/pdf/06.profiles.srivastava.pdf",
+    "poster": "/publications/interviews/posters/divesh-srivastava.jpg"
   },
   {
     "slug": "meral-ozsoyoglu",
@@ -654,7 +685,8 @@
     "photo": "/publications/interviews/photos/ozsoyoglu.jpg",
     "video": "meral-ozsoyoglu.mp4",
     "audio": "meral-ozsoyoglu.mp3",
-    "pdf": "/publications/interviews/pdf/05.profiles.ozsoyoglu.pdf"
+    "pdf": "/publications/interviews/pdf/05.profiles.ozsoyoglu.pdf",
+    "poster": "/publications/interviews/posters/meral-ozsoyoglu.jpg"
   },
   {
     "slug": "dennis-shasha",
@@ -666,7 +698,8 @@
     "photo": "/publications/interviews/photos/copy_of_shasha.jpg",
     "video": "dennis-shasha.mp4",
     "audio": "dennis-shasha.mp3",
-    "pdf": "/publications/interviews/pdf/05.profiles.shasha.pdf"
+    "pdf": "/publications/interviews/pdf/05.profiles.shasha.pdf",
+    "poster": "/publications/interviews/posters/dennis-shasha.jpg"
   },
   {
     "slug": "masaru-kitsuregawa",
@@ -678,7 +711,8 @@
     "photo": "/publications/interviews/photos/kitsuregawa.jpg",
     "video": "masaru-kitsuregawa.mp4",
     "audio": "masaru-kitsuregawa.mp3",
-    "pdf": null
+    "pdf": null,
+    "poster": "/publications/interviews/posters/masaru-kitsuregawa.jpg"
   },
   {
     "slug": "jeff-vitter",
@@ -690,7 +724,9 @@
     "photo": "/publications/interviews/photos/vitter.jpg",
     "video": "jeff-vitter.mp4",
     "audio": "jeff-vitter.mp3",
-    "pdf": "/publications/interviews/pdf/07.profiles.vitter.pdf"
+    "pdf": "/publications/interviews/pdf/07.profiles.vitter.pdf",
+    "poster": "/publications/interviews/posters/jeff-vitter.jpg",
+    "aspect": "480 / 360"
   },
   {
     "slug": "elisa-bertino",
@@ -702,7 +738,9 @@
     "photo": "/publications/interviews/photos/bertino.jpg",
     "video": "elisa-bertino.mp4",
     "audio": "elisa-bertino.mp3",
-    "pdf": "/publications/interviews/pdf/08.profiles.bertino.pdf"
+    "pdf": "/publications/interviews/pdf/08.profiles.bertino.pdf",
+    "poster": "/publications/interviews/posters/elisa-bertino.jpg",
+    "aspect": "480 / 360"
   },
   {
     "slug": "gerhard-weikum",
@@ -716,7 +754,7 @@
     "video": "gerhard-weikum.mp4",
     "audio": "gerhard-weikum.mp3",
     "pdf": "/publications/interviews/pdf/p67.distinguished.weikum.pdf",
-    "aspect": "4 / 3"
+    "aspect": "480 / 360"
   },
   {
     "slug": "surajit-chaudhuri",
@@ -728,7 +766,8 @@
     "photo": "/publications/interviews/photos/chaudhuri.jpg",
     "video": "surajit-chaudhuri.mp4",
     "audio": "surajit-chaudhuri.mp3",
-    "pdf": "/publications/interviews/pdf/p086.profiles.chaudhuri.pdf"
+    "pdf": "/publications/interviews/pdf/p086.profiles.chaudhuri.pdf",
+    "poster": "/publications/interviews/posters/surajit-chaudhuri.jpg"
   },
   {
     "slug": "anhai-doan",
@@ -740,7 +779,9 @@
     "photo": "/publications/interviews/photos/doan.jpg",
     "video": "anhai-doan.mp4",
     "audio": "anhai-doan.mp3",
-    "pdf": "/publications/interviews/pdf/p33.winslett-doan.pdf"
+    "pdf": "/publications/interviews/pdf/p33.winslett-doan.pdf",
+    "poster": "/publications/interviews/posters/anhai-doan.jpg",
+    "aspect": "480 / 360"
   },
   {
     "slug": "ricardo-baeza-yates",
@@ -752,7 +793,8 @@
     "photo": "/publications/interviews/photos/baeza_yates.jpg",
     "video": "ricardo-baeza-yates.mp4",
     "audio": "ricardo-baeza-yates.mp3",
-    "pdf": "/publications/interviews/pdf/p35.winslett-baeza-yates.pdf"
+    "pdf": "/publications/interviews/pdf/p35.winslett-baeza-yates.pdf",
+    "poster": "/publications/interviews/posters/ricardo-baeza-yates.jpg"
   },
   {
     "slug": "boon-thau-loo",
@@ -764,7 +806,9 @@
     "photo": "/publications/interviews/photos/loo.jpg",
     "video": "boon-thau-loo.mp4",
     "audio": "boon-thau-loo.mp3",
-    "pdf": "/publications/interviews/pdf/p41.winslett-loo.pdf"
+    "pdf": "/publications/interviews/pdf/p41.winslett-loo.pdf",
+    "poster": "/publications/interviews/posters/boon-thau-loo.jpg",
+    "aspect": "480 / 360"
   },
   {
     "slug": "kyu-young-whang",
@@ -776,7 +820,9 @@
     "photo": "/publications/interviews/photos/whang.jpg",
     "video": "kyu-young-whang.mp4",
     "audio": "kyu-young-whang.mp3",
-    "pdf": "/publications/interviews/pdf/p35.winslett-whang.pdf"
+    "pdf": "/publications/interviews/pdf/p35.winslett-whang.pdf",
+    "poster": "/publications/interviews/posters/kyu-young-whang.jpg",
+    "aspect": "480 / 360"
   },
   {
     "slug": "peter-buneman",
@@ -788,7 +834,8 @@
     "photo": "/publications/interviews/photos/buneman.jpg",
     "video": "peter-buneman.mp4",
     "audio": "peter-buneman.mp3",
-    "pdf": "/publications/interviews/pdf/p42.profiles.Buneman.pdf"
+    "pdf": "/publications/interviews/pdf/p42.profiles.Buneman.pdf",
+    "poster": "/publications/interviews/posters/peter-buneman.jpg"
   },
   {
     "slug": "serge-abiteboul",
@@ -800,7 +847,8 @@
     "photo": "/publications/interviews/photos/abiteboul.jpg",
     "video": "serge-abiteboul.mp4",
     "audio": "serge-abiteboul.mp3",
-    "pdf": "/publications/interviews/pdf/p25.profiles-abiteboul.pdf"
+    "pdf": "/publications/interviews/pdf/p25.profiles-abiteboul.pdf",
+    "poster": "/publications/interviews/posters/serge-abiteboul.jpg"
   },
   {
     "slug": "georg-gottlob",
@@ -812,7 +860,9 @@
     "photo": "/publications/interviews/photos/gottlob.jpg",
     "video": "georg-gottlob.mp4",
     "audio": "georg-gottlob.mp3",
-    "pdf": "/publications/interviews/pdf/p27.winslett-gottlob.pdf"
+    "pdf": "/publications/interviews/pdf/p27.winslett-gottlob.pdf",
+    "poster": "/publications/interviews/posters/georg-gottlob.jpg",
+    "aspect": "480 / 360"
   },
   {
     "slug": "stefano-ceri",
@@ -824,7 +874,9 @@
     "photo": "/publications/interviews/photos/ceri.jpg",
     "video": "stefano-ceri.mp4",
     "audio": "stefano-ceri.mp3",
-    "pdf": "/publications/interviews/pdf/09.winslett-ceri.pdf"
+    "pdf": "/publications/interviews/pdf/09.winslett-ceri.pdf",
+    "poster": "/publications/interviews/posters/stefano-ceri.jpg",
+    "aspect": "640 / 352"
   },
   {
     "slug": "yannis-ioannidis",
@@ -836,7 +888,8 @@
     "photo": "/publications/interviews/photos/ioannidis.jpg",
     "video": "yannis-ioannidis.mp4",
     "audio": "yannis-ioannidis.mp3",
-    "pdf": "/publications/interviews/pdf/p69-column-winslett-2-ioannidis.pdf"
+    "pdf": "/publications/interviews/pdf/p69-column-winslett-2-ioannidis.pdf",
+    "poster": "/publications/interviews/posters/yannis-ioannidis.jpg"
   },
   {
     "slug": "gerome-miklau",
@@ -848,7 +901,8 @@
     "photo": "/publications/interviews/photos/copy_of_miklau.jpg",
     "video": "gerome-miklau.mp4",
     "audio": "gerome-miklau.mp3",
-    "pdf": "/publications/interviews/pdf/p65-column-winslett-1-miklau.pdf"
+    "pdf": "/publications/interviews/pdf/p65-column-winslett-1-miklau.pdf",
+    "poster": "/publications/interviews/posters/gerome-miklau.jpg"
   },
   {
     "slug": "jennifer-widom",
@@ -860,7 +914,8 @@
     "photo": "/publications/interviews/photos/widom.jpg",
     "video": "jennifer-widom.mp4",
     "audio": "jennifer-widom.mp3",
-    "pdf": "/publications/interviews/pdf/p57-widom-winslett.pdf"
+    "pdf": "/publications/interviews/pdf/p57-widom-winslett.pdf",
+    "poster": "/publications/interviews/posters/jennifer-widom.jpg"
   },
   {
     "slug": "raghu-ramakrishnan",
@@ -872,7 +927,8 @@
     "photo": "/publications/interviews/photos/ramakrishnan.jpg",
     "video": "raghu-ramakrishnan.mp4",
     "audio": "raghu-ramakrishnan.mp3",
-    "pdf": "/publications/interviews/pdf/p78-winslett-ramakrishnan.pdf"
+    "pdf": "/publications/interviews/pdf/p78-winslett-ramakrishnan.pdf",
+    "poster": "/publications/interviews/posters/raghu-ramakrishnan.jpg"
   },
   {
     "slug": "moshe-vardi",
@@ -884,7 +940,8 @@
     "photo": "/publications/interviews/photos/vardi.jpg",
     "video": "moshe-vardi.mp4",
     "audio": "moshe-vardi.mp3",
-    "pdf": "/publications/interviews/pdf/p56-column-marianne-vardi.pdf"
+    "pdf": "/publications/interviews/pdf/p56-column-marianne-vardi.pdf",
+    "poster": "/publications/interviews/posters/moshe-vardi.jpg"
   },
   {
     "slug": "christos-faloutsos",
@@ -896,7 +953,9 @@
     "photo": "/publications/interviews/photos/faloutsos.jpg",
     "video": "christos-faloutsos.mp4",
     "audio": "christos-faloutsos.mp3",
-    "pdf": "/publications/interviews/pdf/p85-column-winslett.pdf"
+    "pdf": "/publications/interviews/pdf/p85-column-winslett.pdf",
+    "poster": "/publications/interviews/posters/christos-faloutsos.jpg",
+    "aspect": "640 / 352"
   },
   {
     "slug": "john-wilkes",
@@ -908,7 +967,9 @@
     "photo": "/publications/interviews/photos/wilkes.jpg",
     "video": "john-wilkes.mp4",
     "audio": "john-wilkes.mp3",
-    "pdf": "/publications/interviews/pdf/p100-column-winslett.pdf"
+    "pdf": "/publications/interviews/pdf/p100-column-winslett.pdf",
+    "poster": "/publications/interviews/posters/john-wilkes.jpg",
+    "aspect": "640 / 352"
   },
   {
     "slug": "jeffrey-naughton",
@@ -920,7 +981,8 @@
     "photo": "/publications/interviews/photos/naughton.jpg",
     "video": "jeffrey-naughton.mp4",
     "audio": "jeffrey-naughton.mp3",
-    "pdf": "/publications/interviews/pdf/DBProfile-naughton1.pdf"
+    "pdf": "/publications/interviews/pdf/DBProfile-naughton1.pdf",
+    "poster": "/publications/interviews/posters/jeffrey-naughton.jpg"
   },
   {
     "slug": "bruce-lindsay",
@@ -932,7 +994,9 @@
     "photo": "/publications/interviews/photos/lindsay.jpg",
     "video": "bruce-lindsay.mp4",
     "audio": "bruce-lindsay.mp3",
-    "pdf": "/publications/interviews/pdf/p71-column-winslet.pdf"
+    "pdf": "/publications/interviews/pdf/p71-column-winslet.pdf",
+    "poster": "/publications/interviews/posters/bruce-lindsay.jpg",
+    "aspect": "640 / 352"
   },
   {
     "slug": "c-mohan",
@@ -944,7 +1008,9 @@
     "photo": "/publications/interviews/photos/mohan.jpg",
     "video": "c-mohan.mp4",
     "audio": "c-mohan.mp3",
-    "pdf": "/publications/interviews/pdf/15.mohan-final.pdf"
+    "pdf": "/publications/interviews/pdf/15.mohan-final.pdf",
+    "poster": "/publications/interviews/posters/c-mohan.jpg",
+    "aspect": "640 / 352"
   },
   {
     "slug": "peter-chen",
@@ -956,7 +1022,9 @@
     "photo": "/publications/interviews/photos/chen.jpg",
     "video": "peter-chen.mp4",
     "audio": "peter-chen.mp3",
-    "pdf": "/publications/interviews/pdf/D.MW-chen-final.pdf"
+    "pdf": "/publications/interviews/pdf/D.MW-chen-final.pdf",
+    "poster": "/publications/interviews/posters/peter-chen.jpg",
+    "aspect": "640 / 352"
   },
   {
     "slug": "pat-selinger",
@@ -968,7 +1036,9 @@
     "photo": "/publications/interviews/photos/selinger.jpg",
     "video": "pat-selinger.mp4",
     "audio": "pat-selinger.mp3",
-    "pdf": "/publications/interviews/pdf/17.selinger-interview.pdf"
+    "pdf": "/publications/interviews/pdf/17.selinger-interview.pdf",
+    "poster": "/publications/interviews/posters/pat-selinger.jpg",
+    "aspect": "640 / 352"
   },
   {
     "slug": "rakesh-agrawal",
@@ -980,7 +1050,9 @@
     "photo": "/publications/interviews/photos/agrawal.jpg",
     "video": "rakesh-agrawal.mp4",
     "audio": "rakesh-agrawal.mp3",
-    "pdf": "/publications/interviews/pdf/D15.rakesh-final-final.pdf"
+    "pdf": "/publications/interviews/pdf/D15.rakesh-final-final.pdf",
+    "poster": "/publications/interviews/posters/rakesh-agrawal.jpg",
+    "aspect": "720 / 480"
   },
   {
     "slug": "philip-bernstein",
@@ -992,7 +1064,9 @@
     "photo": "/publications/interviews/photos/bernstein.jpg",
     "video": "philip-bernstein.mp4",
     "audio": "philip-bernstein.mp3",
-    "pdf": "/publications/interviews/pdf/7.phil-bernstein-final.pdf"
+    "pdf": "/publications/interviews/pdf/7.phil-bernstein-final.pdf",
+    "poster": "/publications/interviews/posters/philip-bernstein.jpg",
+    "aspect": "640 / 352"
   },
   {
     "slug": "michael-stonebraker",
@@ -1004,7 +1078,9 @@
     "photo": "/publications/interviews/photos/stonebraker.jpg",
     "video": "michael-stonebraker.mp4",
     "audio": "michael-stonebraker.mp3",
-    "pdf": "/publications/interviews/pdf/D1-DBP-stonebraker-final.pdf"
+    "pdf": "/publications/interviews/pdf/D1-DBP-stonebraker-final.pdf",
+    "poster": "/publications/interviews/posters/michael-stonebraker.jpg",
+    "aspect": "640 / 352"
   },
   {
     "slug": "jim-gray",
@@ -1016,7 +1092,9 @@
     "photo": "/publications/interviews/photos/gray.jpg",
     "video": "jim-gray.mp4",
     "audio": "jim-gray.mp3",
-    "pdf": "/publications/interviews/pdf/Gray-SIGMOD-Interview-Final.pdf"
+    "pdf": "/publications/interviews/pdf/Gray-SIGMOD-Interview-Final.pdf",
+    "poster": "/publications/interviews/posters/jim-gray.jpg",
+    "aspect": "640 / 352"
   },
   {
     "slug": "david-maier",
@@ -1028,7 +1106,9 @@
     "photo": "/publications/interviews/photos/maier.jpg",
     "video": "david-maier.mp4",
     "audio": "david-maier.mp3",
-    "pdf": "/publications/interviews/pdf/maier-oct-16.pdf"
+    "pdf": "/publications/interviews/pdf/maier-oct-16.pdf",
+    "poster": "/publications/interviews/posters/david-maier.jpg",
+    "aspect": "640 / 352"
   },
   {
     "slug": "hector-garcia-molina",
@@ -1040,7 +1120,9 @@
     "photo": "/publications/interviews/photos/garcia.jpg",
     "video": "hector-garcia-molina.mp4",
     "audio": "hector-garcia-molina.mp3",
-    "pdf": "/publications/interviews/pdf/hector-final1.pdf"
+    "pdf": "/publications/interviews/pdf/hector-final1.pdf",
+    "poster": "/publications/interviews/posters/hector-garcia-molina.jpg",
+    "aspect": "640 / 352"
   },
   {
     "slug": "david-dewitt",
@@ -1052,7 +1134,9 @@
     "photo": "/publications/interviews/photos/dewitt.jpg",
     "video": "david-dewitt.mp4",
     "audio": "david-dewitt.mp3",
-    "pdf": "/publications/interviews/pdf/dewitt-interview.pdf"
+    "pdf": "/publications/interviews/pdf/dewitt-interview.pdf",
+    "poster": "/publications/interviews/posters/david-dewitt.jpg",
+    "aspect": "640 / 352"
   },
   {
     "slug": "avi-silberschatz",
@@ -1064,7 +1148,9 @@
     "photo": "/publications/interviews/photos/silberschatz.jpg",
     "video": "avi-silberschatz.mp4",
     "audio": "avi-silberschatz.mp3",
-    "pdf": "/publications/interviews/pdf/avi-revised-dbprofile.pdf"
+    "pdf": "/publications/interviews/pdf/avi-revised-dbprofile.pdf",
+    "poster": "/publications/interviews/posters/avi-silberschatz.jpg",
+    "aspect": "640 / 352"
   },
   {
     "slug": "gio-wiederhold",
@@ -1078,7 +1164,7 @@
     "video": "gio-wiederhold.mp4",
     "audio": "gio-wiederhold.mp3",
     "pdf": "/publications/interviews/pdf/gio-wiederhold.pdf",
-    "aspect": "4 / 3"
+    "aspect": "640 / 480"
   },
   {
     "slug": "jeffrey-ullman",
@@ -1092,6 +1178,6 @@
     "video": "jeffrey-ullman.mp4",
     "audio": "jeffrey-ullman.mp3",
     "pdf": "/publications/interviews/pdf/jeffrey-ullman.pdf",
-    "aspect": "4 / 3"
+    "aspect": "640 / 480"
   }
 ]

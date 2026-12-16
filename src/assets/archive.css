@@ -6,6 +6,8 @@
 .archive-list { list-style: none; padding: 0; display: grid; gap: 16px; }
 .archive-list li { border: 1px solid var(--line); border-radius: 10px; padding: 18px 22px; }
 .archive-list a { font-weight: 600; font-size: 18px; }
+.archive-list .st { display: block; width: max-content; margin: 0 0 6px; font: 600 11.5px/1.6 var(--sans); letter-spacing: .03em; font-style: normal; padding: 1px 8px; border-radius: 4px; background: var(--tint); color: var(--muted); }
+.archive-list .st-on { background: #e7f6ec; color: #1d7a3e; }
 .archive-list p { margin: 6px 0 0; }
 @media (max-width: 680px) {
   .archive-name { font-size: 18px; padding-left: 10px; }

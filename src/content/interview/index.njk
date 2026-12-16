@@ -1,10 +1,12 @@
 ---
-title: "Distinguished Profiles in Databases (2001–2014)"
+title: "Distinguished Profiles in Databases"
 permalink: "/publications/interview/"
 layout: page.njk
-updated: "2026-12-08"
+updated: "2026-12-16"
 ---
-{%- set list = interviews -%}
-{%- set withPdf = interviews | selectattr("pdf") | length -%}
-<p class="iv-intro">Conversations with leading database researchers, recorded {{ (interviews | sort(false, false, "year") | first).year }}–{{ (interviews | sort(true, false, "year") | first).year }}. Each interview has a video and an audio version, and {{ withPdf }} of the {{ interviews | length }} also have the transcript published in <em>SIGMOD Record</em>.</p>
+{%- set list = profiles -%}
+{%- set withVideo = profiles | selectattr("video") | length -%}
+{%- set withPdf = profiles | selectattr("pdf") | length -%}
+<p class="iv-intro">Conversations with leading members of the database community, recorded for the <em>SIGMOD Record</em> series “Distinguished Profiles in Databases”: interviews by Marianne Winslett and, more recently, by H. V. Jagadish. {{ withVideo }} of the {{ profiles | length }} interviews have a video and all have an audio version; {{ withPdf }} have the transcript published in <em>SIGMOD Record</em>.</p>
 {% include "interview-list.njk" %}
+<p class="iv-note">Also in the series: <a href="/publications/interviews/pdf/databases-in-virtual-organizations.pdf">Databases in Virtual Organizations: A Collective Interview and Call for Researchers</a> (PDF), a write-up of the discussion at a 2004 workshop, with no recording.</p>

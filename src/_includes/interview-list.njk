@@ -21,6 +21,8 @@
   .iv-acts a { display: inline-flex; align-items: center; gap: 4px; font-size: 12.5px; font-weight: 500; text-decoration: none; color: var(--accent); background: var(--accent-soft); border-radius: 999px; padding: 3px 9px; }
   .iv-acts a:hover { background: var(--accent); color: #fff; }
   .iv-acts svg { width: 13px; height: 13px; fill: currentColor; }
+  .iv-who { display: block; font-size: 12.5px; }
+  .iv-note { max-width: 760px; margin: 26px 0 0; font-size: 14.5px; color: var(--muted); }
   .iv-empty { display: none; padding: 24px; text-align: center; color: var(--muted); }
   .prose .iv-grid img { margin: 0; }
   @media (max-width: 520px) { .iv-count { margin-left: 0; width: 100%; } .iv-bar select { flex: 1; } }
@@ -29,23 +31,28 @@
 
 <div class="iv-bar" role="search">
   <input id="iv-q" type="search" placeholder="Search by name" aria-label="Search interviews by name" autocomplete="off">
+  <select id="iv-who" aria-label="Filter by interviewer">
+    <option value="">All interviewers</option>
+    <option value="Marianne Winslett">Marianne Winslett</option>
+    <option value="H. V. Jagadish">H. V. Jagadish</option>
+  </select>
   <select id="iv-sort" aria-label="Sort interviews">
-    <option value="name">Sort: Name (A–Z)</option>
     <option value="new">Sort: Newest first</option>
     <option value="old">Sort: Oldest first</option>
+    <option value="name">Sort: Name (A–Z)</option>
   </select>
   <span class="iv-count" id="iv-count" aria-live="polite">{{ list | length }} interviews</span>
 </div>
 
 <ul class="iv-grid" id="iv-grid">
 {%- for iv in list %}
-  <li class="iv-card" data-name="{{ iv.name | lower }}" data-sortname="{{ iv.name.split(' ') | last | lower }}" data-year="{{ iv.year }}">
+  <li class="iv-card" data-name="{{ iv.name | lower }}" data-sortname="{{ iv.name.split(' ') | last | lower }}" data-order="{{ loop.index0 }}" data-who="{{ iv.interviewer }}">
     <img class="iv-photo" src="{{ iv.photo }}" alt="" width="64" height="64" loading="lazy">
-    <h2 class="iv-name"><a href="{{ iv.url }}">{{ iv.name }}</a></h2>
-    <p class="iv-meta">{{ iv.year }} · {{ iv.duration }}</p>
+    <h2 class="iv-name"><a href="/publications/interview/{{ iv.slug }}/">{{ iv.name }}</a></h2>
+    <p class="iv-meta">{{ iv.year }} · {{ iv.duration }}<span class="iv-who">{{ iv.interviewer }}</span></p>
     <div class="iv-acts">
-      <a href="{{ iv.url }}"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z"/></svg>Watch</a>
-      {%- if iv.mp3 %}<a href="{{ iv.url }}#audio"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1a6 6 0 0 0-6 6v4a2 2 0 0 0 2 2h1V8H3.5V7a4.5 4.5 0 0 1 9 0v1H11v5h1a2 2 0 0 0 2-2V7a6 6 0 0 0-6-6z"/></svg>Listen</a>{% endif %}
+      {%- if iv.video %}<a href="/publications/interview/{{ iv.slug }}/"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z"/></svg>Watch</a>{% endif %}
+      {%- if iv.audio %}<a href="/publications/interview/{{ iv.slug }}/#audio"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1a6 6 0 0 0-6 6v4a2 2 0 0 0 2 2h1V8H3.5V7a4.5 4.5 0 0 1 9 0v1H11v5h1a2 2 0 0 0 2-2V7a6 6 0 0 0-6-6z"/></svg>Listen</a>{% endif %}
       {%- if iv.pdf %}<a href="{{ iv.pdf }}"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1h7l3 3v11H3zm6 1v3h3M5 8h6v1H5zm0 2h6v1H5zm0 2h4v1H5z"/></svg>Transcript</a>{% endif %}
     </div>
   </li>
@@ -56,12 +63,13 @@
 <script>
 (() => {
   const grid = document.getElementById("iv-grid"), q = document.getElementById("iv-q"),
-        sort = document.getElementById("iv-sort"), count = document.getElementById("iv-count"),
+        sort = document.getElementById("iv-sort"), who = document.getElementById("iv-who"), count = document.getElementById("iv-count"),
         empty = document.getElementById("iv-empty"), cards = [...grid.children];
   const order = {
     name: (a, b) => a.dataset.sortname.localeCompare(b.dataset.sortname),
-    new: (a, b) => b.dataset.year - a.dataset.year || order.name(a, b),
-    old: (a, b) => a.dataset.year - b.dataset.year || order.name(a, b),
+    // profiles.json is already in newest-first order (recording year, then SIGMOD Record publication)
+    new: (a, b) => a.dataset.order - b.dataset.order,
+    old: (a, b) => b.dataset.order - a.dataset.order,
   };
   const plain = (s) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(); // "garcia" finds "García"
   cards.forEach((c) => { c.dataset.key = plain(c.dataset.name); });
@@ -69,7 +77,7 @@
     const term = plain(q.value.trim());
     let shown = 0;
     cards.sort(order[sort.value]).forEach((c) => {
-      const hit = !term || c.dataset.key.includes(term);
+      const hit = (!term || c.dataset.key.includes(term)) && (!who.value || c.dataset.who === who.value);
       c.hidden = !hit; shown += hit;
       grid.appendChild(c);
     });
@@ -78,5 +86,6 @@
   }
   q.addEventListener("input", update);
   sort.addEventListener("change", update);
+  who.addEventListener("change", update);
 })();
 </script>

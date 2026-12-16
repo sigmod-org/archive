@@ -2,7 +2,7 @@
 
 Copies of ACM SIGMOD's historical publications, served at
 **https://archive.sigmod.org/**, deployed over SSH by `.github/workflows/deploy-archive-sigmod.yml` on every push to `main`.
-The interview video and audio live on the server in `/media/distinguished_profiles/` (not in this repo); the deploy never touches `/media/`.
+The interview video and audio live on the server in `/media/distinguished_profiles/<slug>.mp4|.mp3` (not in this repo; uploaded with rsync over SSH); the deploy never touches `/media/`.
 The old GitHub Pages workflow (`pages.yml`) is kept but disabled.
 
 | Path | What |
@@ -10,7 +10,7 @@ The old GitHub Pages workflow (`pages.yml`) is kept but disabled.
 | `/publications/discs/` | SIGMOD Digital Symposium Collection (DiSC), 1999–2011: all 13 volumes |
 | `/publications/anthology/` | The ACM SIGMOD Anthology: contents of volumes 1–6, images and the volume 6 pages |
 | `/publications/dblp/` | The DBLP pages from the Anthology discs (1999 snapshot) |
-| `/publications/interview/`, `/publications/interviews/` | Distinguished Profiles in Databases: 66 interview pages, photos and transcript PDFs. Video (MP4) and audio (MP3) play from `https://archive.sigmod.org/media/distinguished_profiles/` |
+| `/publications/interview/`, `/publications/interviews/` | Distinguished Profiles in Databases: one list page and one page per interview (89, by Marianne Winslett and H. V. Jagadish), all generated from `src/_data/profiles.json` (kept in newest-first order: recording year, then SIGMOD Record publication), with photos, posters and transcript PDFs. Video (MP4) and audio (MP3) play from `https://archive.sigmod.org/media/distinguished_profiles/<slug>.mp4|.mp3` |
 | `/publications/digital-review/` | The SIGMOD Digital Review (H. V. Jagadish, editor): 1999–2000 pages and the 2006 reviews, copied from the Wayback Machine (newest capture of each page, up to September 2014). PHP pages were saved under static names; the query form and logins do not work |
 
 The site uses the [www.sigmod.org](https://github.com/sigmod-org/www.sigmod.org) look (Eleventy, same CSS,

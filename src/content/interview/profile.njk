@@ -9,7 +9,8 @@ eleventyComputed:
 updated: "2026-12-16"
 ---
 {#- One page per interview, built from src/_data/profiles.json.
-    The MP4/MP3 files live on the server in interviewMedia.base (never in this repo). -#}
+    The MP4/MP3 files live on the server in interviewMedia.base (never in this repo).
+    The SIGMOD Record issue comes from "pub" (YYYY-MM): volume = year - 1971, issue = quarter (Mar 1 … Dec 4). -#}
 {%- set mp4 = interviewMedia.base ~ iv.video if iv.video else "" -%}
 {%- set mp3 = interviewMedia.base ~ iv.audio -%}
 {%- set dur = iv.duration.split(":") -%}
@@ -22,6 +23,7 @@ updated: "2026-12-16"
   .iv-more { display: grid; gap: 12px; max-width: 820px; }
   .iv-more > div { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 12px; }
   .iv-more strong { min-width: 90px; color: var(--ink); }
+  .iv-issue { color: var(--muted); font-size: 14.5px; }
   .iv-more audio { flex: 1 1 260px; min-width: 0; height: 40px; }
 </style>
 
@@ -43,7 +45,7 @@ updated: "2026-12-16"
   {%- if iv.video %}
   <div id="video"><strong>Video</strong><a href="{{ mp4 }}" download>Download MP4</a></div>
   {%- endif %}
-  <div id="transcript"><strong>Transcript</strong>{% if iv.pdf %}<a href="{{ iv.pdf }}">Read the interview in <em>SIGMOD Record</em> (PDF)</a>{% elif iv.transcript == "forthcoming" %}<span>Forthcoming in <em>SIGMOD Record</em>.</span>{% else %}<span>Not published in <em>SIGMOD Record</em>.</span>{% endif %}</div>
+  <div id="transcript"><strong>Transcript</strong>{% if iv.pdf %}<a href="{{ iv.pdf }}">Read the interview in <em>SIGMOD Record</em> (PDF)</a>{% if iv.pub %}{% set pub = iv.pub.split("-") %}<span class="iv-issue">Vol. {{ (pub[0] | int) - 1971 }}, No. {{ ((pub[1] | int) / 3) | round(0, "ceil") }}, {{ pub[0] }}</span>{% endif %}{% elif iv.transcript == "forthcoming" %}<span>Forthcoming in <em>SIGMOD Record</em>.</span>{% else %}<span>Not published in <em>SIGMOD Record</em>.</span>{% endif %}</div>
   {%- for other in profiles %}{% if other.name == iv.name and other.slug != iv.slug %}
   <div><strong>See also</strong><a href="/publications/interview/{{ other.slug }}/">{{ other.name }}, recorded {{ other.year }}</a></div>
   {%- endif %}{% endfor %}

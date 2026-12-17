@@ -403,6 +403,19 @@
     "poster": "/publications/interviews/posters/carlo-zaniolo.jpg"
   },
   {
+    "slug": "h-v-jagadish",
+    "name": "H V Jagadish",
+    "interviewer": "Marianne Winslett",
+    "year": 2012,
+    "pub": "2016-06",
+    "duration": "39:50",
+    "photo": "/publications/interviews/photos/jagadish.jpg",
+    "video": "h-v-jagadish.mp4",
+    "audio": "h-v-jagadish.mp3",
+    "pdf": "/publications/interviews/pdf/08_profiles_Jagadish.pdf",
+    "poster": "/publications/interviews/posters/h-v-jagadish.jpg"
+  },
+  {
     "slug": "rick-snodgrass",
     "name": "Rick Snodgrass",
     "interviewer": "Marianne Winslett",
@@ -414,19 +427,6 @@
     "audio": "rick-snodgrass.mp3",
     "pdf": "/publications/interviews/pdf/07_profiles_Snodgrass.pdf",
     "poster": "/publications/interviews/posters/rick-snodgrass.jpg"
-  },
-  {
-    "slug": "h-v-jagadish",
-    "name": "H V Jagadish",
-    "interviewer": "Marianne Winslett",
-    "year": 2012,
-    "pub": "2015-06",
-    "duration": "39:50",
-    "photo": "/publications/interviews/photos/jagadish.jpg",
-    "video": "h-v-jagadish.mp4",
-    "audio": "h-v-jagadish.mp3",
-    "pdf": "/publications/interviews/pdf/08_profiles_Jagadish.pdf",
-    "poster": "/publications/interviews/posters/h-v-jagadish.jpg"
   },
   {
     "slug": "anand-rajaraman",
